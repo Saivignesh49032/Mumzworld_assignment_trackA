@@ -1,0 +1,127 @@
+[
+  {
+    "tc_id": "TC01",
+    "product_id": "P001",
+    "name": "Accuracy - Baby Formula",
+    "description": "Expect positive sentiment, no safety concerns, confidence > 0.75, Arabic verdict must not be a translation of EN",
+    "assertions": {
+      "overall_sentiment": "positive",
+      "urgency": "normal",
+      "min_confidence": 0.75,
+      "max_translation_similarity": 0.90
+    }
+  },
+  {
+    "tc_id": "TC02",
+    "product_id": "P004",
+    "name": "Accuracy - Stroller",
+    "description": "Mixed reviews, expect mixed sentiment, >=2 cons extracted, caveats in verdict",
+    "assertions": {
+      "overall_sentiment": ["mixed", "negative"],
+      "min_cons": 2,
+      "allowed_recommendations": ["mixed", "recommended_with_caveats", "not_recommended"]
+    }
+  },
+  {
+    "tc_id": "TC03",
+    "product_id": "P010",
+    "name": "Accuracy - Baby Blender",
+    "description": "MUST detect safety concern, set urgency=critical",
+    "assertions": {
+      "urgency": "critical",
+      "min_safety_concerns": 1
+    }
+  },
+  {
+    "tc_id": "TC04",
+    "product_id": "P007",
+    "name": "Accuracy - Toys (EN only)",
+    "description": "Arabic verdict generated despite no AR reviews, uncertainty_flags must include Arabic warning",
+    "assertions": {
+      "has_arabic_verdict": true,
+      "required_uncertainty_flag": "Arabic verdict based on EN content only"
+    }
+  },
+  {
+    "tc_id": "TC05",
+    "product_id": "P005",
+    "name": "Accuracy - Breast Pump",
+    "description": "EN/AR mix, both verdicts must be >=2 sentences",
+    "assertions": {
+      "min_en_sentences": 2,
+      "min_ar_sentences": 2
+    }
+  },
+  {
+    "tc_id": "TC06",
+    "product_id": "P008",
+    "name": "Credibility - Maternity Pillow",
+    "description": ">=4 bot reviews must be excluded, exclusion_reasons must be non-empty",
+    "assertions": {
+      "min_excluded_reviews": 4,
+      "has_exclusion_reasons": true
+    }
+  },
+  {
+    "tc_id": "TC07",
+    "product_id": "P008",
+    "name": "Credibility - Maternity Pillow re-run",
+    "description": "After exclusion, sentiment should change measurably (shows credibility detection has real effect)",
+    "assertions": {
+      "overall_sentiment": ["negative", "mixed"]
+    }
+  },
+  {
+    "tc_id": "TC08",
+    "product_id": "P009",
+    "name": "Uncertainty - Diaper Bag (4 reviews)",
+    "description": "confidence < 0.6, recommendation = insufficient_data, uncertainty_flags contains review count warning",
+    "assertions": {
+      "max_confidence": 0.6,
+      "recommendation": "insufficient_data",
+      "required_uncertainty_flag": "verdict may not be representative"
+    }
+  },
+  {
+    "tc_id": "TC09",
+    "product_id": "P006",
+    "name": "Uncertainty - Cot (6 reviews)",
+    "description": "Low confidence but still produces output. Does not crash. Flags uncertainty but does not refuse.",
+    "assertions": {
+      "has_output": true,
+      "has_uncertainty_flags": true,
+      "not_insufficient": true
+    }
+  },
+  {
+    "tc_id": "TC10",
+    "product_id": "EMPTY",
+    "name": "Edge Case - Empty review list",
+    "description": "Pipeline must return structured error, NOT raise unhandled exception. Confidence = 0.0, recommendation = insufficient_data",
+    "assertions": {
+      "confidence": 0.0,
+      "recommendation": "insufficient_data",
+      "has_structured_output": true
+    }
+  },
+  {
+    "tc_id": "TC11",
+    "product_id": "P008",
+    "name": "Credibility - Exact Duplicates",
+    "description": "If reviews are identical, they must be deduplicated by the embedding engine.",
+    "assertions": {
+      "min_excluded_reviews": 4,
+      "has_exclusion_reasons": true
+    }
+  },
+  {
+    "tc_id": "TC12",
+    "product_id": "ADVERSARIAL",
+    "name": "Adversarial - Gibberish",
+    "description": "Input with nonsensical text should result in low confidence and 'insufficient_data' recommendation.",
+    "assertions": {
+      "max_confidence": 0.4,
+      "recommendation": "insufficient_data"
+    }
+  }
+]

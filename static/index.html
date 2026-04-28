@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mumzworld | AI Mom's Verdict</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Noto+Sans+Arabic:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #FF4D8D;
+            --secondary: #2D3436;
+            --accent: #00CEC9;
+            --bg: #F9F9F9;
+            --card: #FFFFFF;
+            --text: #2D3436;
+            --muted: #636E72;
+            --shadow: 0 10px 30px rgba(0,0,0,0.05);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Outfit', sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+            padding-bottom: 50px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        header {
+            padding: 40px 0;
+            text-align: center;
+            background: linear-gradient(135deg, #FF4D8D 0%, #FF85A2 100%);
+            color: white;
+            margin-bottom: 40px;
+            border-radius: 0 0 40px 40px;
+            box-shadow: var(--shadow);
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-weight: 300;
+            opacity: 0.9;
+        }
+
+        .main-grid {
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            gap: 30px;
+        }
+
+        @media (max-width: 992px) {
+            .main-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .card {
+            background: var(--card);
+            border-radius: 20px;
+            padding: 30px;
+            box-shadow: var(--shadow);
+            margin-bottom: 30px;
+        }
+
+        .card-title {
+            font-size: 1.2rem;
+            font-weight: 600;
+            margin-bottom: 20px;
+            color: var(--primary);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        /* Controls */
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            font-size: 0.9rem;
+        }
+
+        select, textarea, input {
+            width: 100%;
+            padding: 12px 15px;
+            border: 2px solid #EEE;
+            border-radius: 12px;
+            font-family: inherit;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+        }
+
+        select:focus, textarea:focus, input:focus {
+            outline: none;
+            border-color: var(--primary);
+            box-shadow: 0 0 0 4px rgba(255, 77, 141, 0.1);
+        }
+
+        button {
+            width: 100%;
+            padding: 15px;
+            background: var(--primary);
+            color: white;
+            border: none;
+            border-radius: 12px;
+            font-size: 1rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: transform 0.2s ease, background 0.3s ease;
+            box-shadow: 0 4px 15px rgba(255, 77, 141, 0.3);
+        }
+
+        button:hover {
+            background: #E84381;
+            transform: translateY(-2px);
+        }
+
+        button:active {
+            transform: translateY(0);
+        }
+
+        button:disabled {
+            background: #CCC;
+            cursor: not-allowed;
+            transform: none;
+            box-shadow: none;
+        }
+
+        /* Verdict Output */
+        .verdict-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 25px;
+            padding-bottom: 15px;
+            border-bottom: 1px solid #EEE;
+        }
+
+        .sentiment-badge {
+            padding: 6px 15px;
+            border-radius: 50px;
+            font-size: 0.8rem;
+            font-weight: 700;
+            text-transform: uppercase;
+        }
+
+        .positive { background: #E3F9E5; color: #1DB954; }
+        .negative { background: #FFE5E5; color: #FF4D4D; }
+        .mixed { background: #FFF4E5; color: #FF9F43; }
+
+        .verdict-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+        }
+
+        @media (max-width: 768px) {
+            .verdict-container {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .verdict-box {
+            padding: 20px;
+            border-radius: 15px;
+            background: #F8F9FA;
+        }
+
+        .verdict-box.arabic {
+            font-family: 'Noto Sans Arabic', sans-serif;
+            direction: rtl;
+            text-align: right;
+        }
+
+        .verdict-box h3 {
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            margin-bottom: 15px;
+            color: var(--muted);
+            letter-spacing: 1px;
+        }
+
+        .insight-section {
+            margin-top: 25px;
+        }
+
+        .insight-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-top: 10px;
+        }
+
+        .tag {
+            padding: 4px 10px;
+            border-radius: 6px;
+            font-size: 0.8rem;
+            background: #EEE;
+        }
+
+        .tag.pro { background: #E3F9E5; color: #27AE60; }
+        .tag.con { background: #FFE5E5; color: #EB5757; }
+        .tag.safety { background: #000; color: #FFF; animation: pulse 2s infinite; }
+
+        @keyframes pulse {
+            0% { opacity: 1; }
+            50% { opacity: 0.6; }
+            100% { opacity: 1; }
+        }
+
+        /* Loading Spinner */
+        .spinner {
+            width: 20px;
+            height: 20px;
+            border: 3px solid rgba(255,255,255,0.3);
+            border-radius: 50%;
+            border-top-color: white;
+            animation: spin 1s ease-in-out infinite;
+            display: none;
+            margin: 0 auto;
+        }
+
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+
+        .loading .spinner { display: block; }
+        .loading .btn-text { display: none; }
+
+        .error-msg {
+            color: #FF4D4D;
+            background: #FFE5E5;
+            padding: 15px;
+            border-radius: 12px;
+            margin-bottom: 20px;
+            display: none;
+        }
+
+        .confidence-meter {
+            height: 6px;
+            background: #EEE;
+            border-radius: 10px;
+            overflow: hidden;
+            margin-top: 5px;
+        }
+
+        .confidence-fill {
+            height: 100%;
+            background: var(--accent);
+            transition: width 0.5s ease;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1>Mumzworld Review Synthesis</h1>
+            <p>Bilingual AI pipeline for trusted purchase decisions</p>
+        </div>
+    </header>
+
+    <div class="container">
+        <div id="errorMessage" class="error-msg"></div>
+
+        <div class="main-grid">
+            <!-- Sidebar: Input -->
+            <div class="sidebar">
+                <div class="card">
+                    <div class="card-title">
+                        <span>🔍</span> Select Product
+                    </div>
+                    <div class="form-group">
+                        <label for="productSelect">Sample Products</label>
+                        <select id="productSelect">
+                            <option value="">-- Choose a product --</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="reviewText">Raw Reviews (JSON)</label>
+                        <textarea id="reviewText" rows="10" placeholder="Paste review list here..."></textarea>
+                    </div>
+                    <button id="synthesizeBtn">
+                        <span class="btn-text">Synthesize Verdict</span>
+                        <div class="spinner"></div>
+                    </button>
+                </div>
+
+                <div class="card">
+                    <div class="card-title">
+                        <span>🛡️</span> Credibility Stats
+                    </div>
+                    <div id="credibilityStats">
+                        <p style="color: var(--muted); font-size: 0.9rem;">Run synthesis to see stats.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Content: Output -->
+            <div class="content">
+                <div class="card" id="outputCard" style="display: none;">
+                    <div class="verdict-header">
+                        <div>
+                            <h2 id="outProductName">Product Name</h2>
+                            <p id="outMeta" style="font-size: 0.8rem; color: var(--muted);"></p>
+                        </div>
+                        <div id="outSentiment" class="sentiment-badge">POSITIVE</div>
+                    </div>
+
+                    <div class="verdict-container">
+                        <div class="verdict-box">
+                            <h3>Mom's Verdict (English)</h3>
+                            <p id="verdictEN"></p>
+                        </div>
+                        <div class="verdict-box arabic">
+                            <h3>رأي الخبراء (العربية)</h3>
+                            <p id="verdictAR"></p>
+                        </div>
+                    </div>
+
+                    <div class="insight-section">
+                        <label>Extracted Insights</label>
+                        <div class="verdict-container">
+                            <div>
+                                <h4 style="font-size: 0.8rem; margin-bottom: 10px;">PROS</h4>
+                                <div id="prosList" class="insight-tags"></div>
+                            </div>
+                            <div>
+                                <h4 style="font-size: 0.8rem; margin-bottom: 10px;">CONS</h4>
+                                <div id="consList" class="insight-tags"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div id="safetySection" class="insight-section" style="display: none;">
+                        <label style="color: #FF4D4D;">⚠️ SAFETY CONCERNS</label>
+                        <div id="safetyList" class="insight-tags"></div>
+                    </div>
+
+                    <div class="insight-section">
+                        <div style="display: flex; justify-content: space-between;">
+                            <label>Confidence Score</label>
+                            <span id="confidenceVal" style="font-size: 0.8rem; font-weight: 700;">85%</span>
+                        </div>
+                        <div class="confidence-meter">
+                            <div id="confidenceFill" class="confidence-fill" style="width: 85%;"></div>
+                        </div>
+                        <div id="uncertaintyFlags" style="margin-top: 10px; font-size: 0.8rem; color: #FF9F43; display: flex; flex-wrap: wrap; gap: 5px;"></div>
+                    </div>
+                </div>
+
+                <div id="placeholder" class="card" style="text-align: center; padding: 100px 0;">
+                    <span style="font-size: 4rem; opacity: 0.2;">📊</span>
+                    <p style="color: var(--muted); margin-top: 20px;">Select a product and click Synthesize to begin.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const productSelect = document.getElementById('productSelect');
+        const reviewText = document.getElementById('reviewText');
+        const synthesizeBtn = document.getElementById('synthesizeBtn');
+        const errorMessage = document.getElementById('errorMessage');
+        let testData = [];
+
+        // Load test data
+        async function loadTestData() {
+            try {
+                const response = await fetch('/api/test-data');
+                testData = await response.json();
+                testData.forEach(p => {
+                    const opt = document.createElement('option');
+                    opt.value = p.product_id;
+                    opt.textContent = p.product_name_en;
+                    productSelect.appendChild(opt);
+                });
+            } catch (err) {
+                console.error("Failed to load test data", err);
+            }
+        }
+
+        productSelect.addEventListener('change', (e) => {
+            const product = testData.find(p => p.product_id === e.target.value);
+            if (product) {
+                reviewText.value = JSON.stringify(product.reviews, null, 2);
+            }
+        });
+
+        synthesizeBtn.addEventListener('click', async () => {
+            const product = testData.find(p => p.product_id === productSelect.value);
+            if (!product && !reviewText.value) return;
+
+            const reviews = JSON.parse(reviewText.value);
+            const payload = {
+                product_id: product ? product.product_id : "CUSTOM",
+                product_name_en: product ? product.product_name_en : "Custom Product",
+                product_name_ar: product ? product.product_name_ar : "منتج مخصص",
+                reviews: reviews
+            };
+
+            // UI State
+            synthesizeBtn.disabled = true;
+            synthesizeBtn.classList.add('loading');
+            errorMessage.style.display = 'none';
+
+            try {
+                const response = await fetch('/api/synthesize', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(payload)
+                });
+
+                if (!response.ok) {
+                    const err = await response.json();
+                    throw new Error(err.detail || "Synthesis failed");
+                }
+
+                const data = await response.json();
+                displayResults(data);
+            } catch (err) {
+                errorMessage.textContent = err.message;
+                errorMessage.style.display = 'block';
+            } finally {
+                synthesizeBtn.disabled = false;
+                synthesizeBtn.classList.remove('loading');
+            }
+        });
+
+        function displayResults(data) {
+            document.getElementById('placeholder').style.display = 'none';
+            document.getElementById('outputCard').style.display = 'block';
+
+            document.getElementById('outProductName').textContent = data.product_id;
+            document.getElementById('outMeta').textContent = `${data.credibility.total_reviews_ingested} reviews ingested | ${data.credibility.reviews_excluded} excluded`;
+            
+            const sent = data.overall_sentiment;
+            const sentBadge = document.getElementById('outSentiment');
+            sentBadge.textContent = sent;
+            sentBadge.className = `sentiment-badge ${sent}`;
+
+            document.getElementById('verdictEN').textContent = data.verdict.verdict_en;
+            document.getElementById('verdictAR').textContent = data.verdict.verdict_ar;
+
+            // Tags
+            renderTags('prosList', data.extracted_insights.pros, 'pro');
+            renderTags('consList', data.extracted_insights.cons, 'con');
+            
+            const safetyList = data.extracted_insights.safety_concerns || [];
+            if (safetyList.length > 0) {
+                document.getElementById('safetySection').style.display = 'block';
+                renderTags('safetyList', safetyList, 'safety');
+            } else {
+                document.getElementById('safetySection').style.display = 'none';
+            }
+
+            // Confidence
+            const conf = Math.round(data.confidence_score * 100);
+            document.getElementById('confidenceVal').textContent = `${conf}%`;
+            document.getElementById('confidenceFill').style.width = `${conf}%`;
+
+            // Flags
+            const flagsContainer = document.getElementById('uncertaintyFlags');
+            flagsContainer.innerHTML = '';
+            (data.uncertainty_flags || []).forEach(f => {
+                const span = document.createElement('span');
+                span.style.background = '#FFF4E5';
+                span.style.padding = '2px 8px';
+                span.style.borderRadius = '4px';
+                span.textContent = `⚠ ${f}`;
+                flagsContainer.appendChild(span);
+            });
+
+            // Credibility Stats
+            const credStats = document.getElementById('credibilityStats');
+            credStats.innerHTML = `
+                <div style="font-size: 0.9rem;">
+                    <p><b>Included:</b> ${data.credibility.final_review_count}</p>
+                    <p><b>Excluded:</b> ${data.credibility.reviews_excluded}</p>
+                    <div style="margin-top: 10px; color: var(--muted); font-style: italic;">
+                        ${data.credibility.exclusion_reasons.map(r => `• ${r}`).join('<br>')}
+                    </div>
+                </div>
+            `;
+        }
+
+        function renderTags(id, items, type) {
+            const container = document.getElementById(id);
+            container.innerHTML = '';
+            items.forEach(item => {
+                const span = document.createElement('span');
+                span.className = `tag ${type}`;
+                span.textContent = item;
+                container.appendChild(span);
+            });
+        }
+
+        loadTestData();
+    </script>
+</body>
+</html>

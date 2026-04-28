@@ -1,0 +1,191 @@
+[
+  {
+    "product_id": "P001",
+    "product_name_en": "Baby Formula (Aptamil Stage 1)",
+    "product_name_ar": "حليب أطفال أبتاميل المرحلة 1",
+    "reviews": [
+      { "review_id": "P001_R01", "text": "This formula is amazing, my baby digests it so well. Mashallah very good quality.", "rating": 5, "verified_purchase": true, "raw_language": "en" },
+      { "review_id": "P001_R02", "text": "والله شي ممتاز، بنتي احبت المنتج وما سبب لها اي مغص الحمدلله", "rating": 5, "verified_purchase": true, "raw_language": "ar" },
+      { "review_id": "P001_R03", "text": "Good value for money, fast delivery to Dubai.", "rating": 4, "verified_purchase": true, "raw_language": "en" },
+      { "review_id": "P001_R04", "text": "اوصي فيه لكل الامهات، أفضل حليب جربته لولدي", "rating": 5, "verified_purchase": true, "raw_language": "ar" },
+      { "review_id": "P001_R05", "text": "Baby likes it but the price increased recently which is annoying.", "rating": 4, "verified_purchase": true, "raw_language": "en" },
+      { "review_id": "P001_R06", "text": "ممتاز جدا التوصيل سريع", "rating": 5, "verified_purchase": true, "raw_language": "ar" },
+      { "review_id": "P001_R07", "text": "Dissolves easily in water without clumping. Very convenient.", "rating": 5, "verified_purchase": true, "raw_language": "en" },
+      { "review_id": "P001_R08", "text": "ما شاء الله جودة ممتازة وسعر مناسب", "rating": 4, "verified_purchase": true, "raw_language": "ar" },
+      { "review_id": "P001_R09", "text": "Great formula but sometimes out of stock.", "rating": 4, "verified_purchase": true, "raw_language": "en" },
+      { "review_id": "P001_R10", "text": "ولدي تقبله بسرعة، شكرا ممزورلد", "rating": 5, "verified_purchase": true, "raw_language": "ar" },
+      { "review_id": "P001_R11", "text": "Subscription is very handy, never run out now.", "rating": 5, "verified_purchase": true, "raw_language": "en" },
+      { "review_id": "P001_R12", "text": "جيد", "rating": 5, "verified_purchase": true, "raw_language": "ar" },
+      { "review_id": "P001_R13", "text": "Only formula that didn't cause reflux for my son.", "rating": 5, "verified_purchase": true, "raw_language": "en" },
+      { "review_id": "P001_R14", "text": "علبة التوفير حجمها ممتاز وتدوم فترة أطول", "rating": 5, "verified_purchase": true, "raw_language": "ar" },
+      { "review_id": "P001_R15", "text": "My doctor recommended this and it works great.", "rating": 5, "verified_purchase": true, "raw_language": "en" },
+      { "review_id": "P001_R16", "text": "التغليف كان سيء شوي في آخر طلبية", "rating": 3, "verified_purchase": true, "raw_language": "ar" },
+      { "review_id": "P001_R17", "text": "Love it.", "rating": 5, "verified_purchase": true, "raw_language": "en" },
+      { "review_id": "P001_R18", "text": "أنصح فيه وبشدة", "rating": 5, "verified_purchase": true, "raw_language": "ar" }
+    ]
+  },
+  {
+    "product_id": "P002",
+    "product_name_en": "Car Seat (Joie i-Gemm 2)",
+    "product_name_ar": "مقعد سيارة جوي آي جيم 2",
+    "reviews": [
+      { "review_id": "P002_R01", "text": "Very sturdy car seat, feels extremely safe. The padding is plush.", "rating": 5, "verified_purchase": true, "raw_language": "en" },
+      { "review_id": "P002_R02", "text": "A bit heavy to carry around compared to our old one, but safety comes first.", "rating": 4, "verified_purchase": true, "raw_language": "en" },
+      { "review_id": "P002_R03", "text": "مقعد ممتاز وآمن جدا للطفل", "rating": 5, "verified_purchase": true, "raw_language": "ar" },
+      { "review_id": "P002_R04", "text": "Clicks easily into the Isofix base. Installation was a breeze.", "rating": 5, "verified_purchase": true, "raw_language": "en" },
+      { "review_id": "P002_R05", "text": "The canopy provides great sun protection which is needed in Dubai.", "rating": 5, "verified_purchase": true, "raw_language": "en" },
+      { "review_id": "P002_R06", "text": "ثقيل شوي بس جودته عالية", "rating": 4, "verified_purchase": true, "raw_language": "ar" },
+      { "review_id": "P002_R07", "text": "My newborn looks very comfortable and secure in the insert.", "rating": 5, "verified_purchase": true, "raw_language": "en" },
+      { "review_id": "P002_R08", "text": "Strap adjustment is slightly fiddly.", "rating": 3, "verified_purchase": true, "raw_language": "en" },
+      { "review_id": "P002_R09", "text": "Good quality mashallah.", "rating": 5, "verified_purchase": true, "raw_language": "en" },
+      { "review_id": "P002_R10", "text": "لون جميل وسهل التنظيف", "rating": 5, "verified_purchase": true, "raw_language": "ar" },
+      { "review_id": "P002_R11", "text": "Fits well in my small car.", "rating": 4, "verified_purchase": true, "raw_language": "en" },
+      { "review_id": "P002_R12", "text": "Highly recommended for new parents.", "rating": 5, "verified_purchase": true, "raw_language": "en" }
+    ]
+  },
+  {
+    "product_id": "P003",
+    "product_name_en": "Baby Monitor (Motorola MBP36XL)",
+    "product_name_ar": "جهاز مراقبة الأطفال موتورولا",
+    "reviews": [
+      { "review_id": "P003_R01", "text": "الشاشة واضحة جدا والصوت نقي، والله شي ممتاز", "rating": 5, "verified_purchase": true, "raw_language": "ar" },
+      { "review_id": "P003_R02", "text": "البطارية تفضى بسرعة، لازم يكون مشبوك بالشاحن أغلب الوقت", "rating": 3, "verified_purchase": true, "raw_language": "ar" },
+      { "review_id": "P003_R03", "text": "الكاميرا تتحرك عن بعد وهالشي وايد مريح", "rating": 5, "verified_purchase": true, "raw_language": "ar" },
+      { "review_id": "P003_R04", "text": "Screen size is perfect, great monitor overall.", "rating": 4, "verified_purchase": true, "raw_language": "en" },
+      { "review_id": "P003_R05", "text": "الرؤية الليلية ممتازة واضحة", "rating": 5, "verified_purchase": true, "raw_language": "ar" },
+      { "review_id": "P003_R06", "text": "سعر مبالغ فيه مقارنة بالأنواع الثانية", "rating": 2, "verified_purchase": true, "raw_language": "ar" },
+      { "review_id": "P003_R07", "text": "الجهاز فقد الاتصال بالكاميرا مرتين", "rating": 2, "verified_purchase": true, "raw_language": "ar" },
+      { "review_id": "P003_R08", "text": "اوصي فيه، ريحني كثير وقت نوم الطفل", "rating": 5, "verified_purchase": true, "raw_language": "ar" }
+    ]
+  },
+  {
+    "product_id": "P004",
+    "product_name_en": "Stroller (Bugaboo Ant)",
+    "product_name_ar": "عربية أطفال بوجابو آنت",
+    "reviews": [
+      { "review_id": "P004_R01", "text": "Super compact for travel, fits in overhead cabin easily.", "rating": 5, "verified_purchase": true, "raw_language": "en" },
+      { "review_id": "P004_R02", "text": "حجمها ممتاز للسفر بس طيها معقد شوي", "rating": 3, "verified_purchase": true, "raw_language": "ar" },
+      { "review_id": "P004_R03", "text": "The fold mechanism is way too complicated, I struggle every time.", "rating": 2, "verified_purchase": true, "raw_language": "en" },
+      { "review_id": "P004_R04", "text": "عربية ممتازة وخفيفة الوزن", "rating": 4, "verified_purchase": true, "raw_language": "ar" },
+      { "review_id": "P004_R05", "text": "Storage basket is tiny, you can barely fit a diaper bag.", "rating": 2, "verified_purchase": true, "raw_language": "en" },
+      { "review_id": "P004_R06", "text": "Not good for rough surfaces, wheels are too small.", "rating": 3, "verified_purchase": true, "raw_language": "en" },
+      { "review_id": "P004_R07", "text": "شكلها انيق جدا بس مو عملية للمشاوير اليومية الطويلة", "rating": 3, "verified_purchase": true, "raw_language": "ar" },
+      { "review_id": "P004_R08", "text": "Love that it can be parent-facing!", "rating": 5, "verified_purchase": true, "raw_language": "en" },
+      { "review_id": "P004_R09", "text": "السعر غالي على عربية سفر بس", "rating": 2, "verified_purchase": true, "raw_language": "ar" },
+      { "review_id": "P004_R10", "text": "Seat seems a bit narrow for my toddler.", "rating": 3, "verified_purchase": true, "raw_language": "en" },
+      { "review_id": "P004_R11", "text": "جودة بوجابو معروفة ما شاء الله، متينة رغم صغرها", "rating": 5, "verified_purchase": true, "raw_language": "ar" },
+      { "review_id": "P004_R12", "text": "Great for mall walks.", "rating": 4, "verified_purchase": true, "raw_language": "en" },
+      { "review_id": "P004_R13", "text": "Very maneuverable with one hand.", "rating": 4, "verified_purchase": true, "raw_language": "en" },
+      { "review_id": "P004_R14", "text": "الطي يحتاج تدريب", "rating": 3, "verified_purchase": true, "raw_language": "ar" },
+      { "review_id": "P004_R15", "text": "Best travel stroller I've owned.", "rating": 5, "verified_purchase": true, "raw_language": "en" },
+      { "review_id": "P004_R16", "text": "ممتازة للمطارات", "rating": 5, "verified_purchase": true, "raw_language": "ar" },
+      { "review_id": "P004_R17", "text": "Sun canopy is generous.", "rating": 4, "verified_purchase": true, "raw_language": "en" },
+      { "review_id": "P004_R18", "text": "خفيفة وعملية", "rating": 4, "verified_purchase": true, "raw_language": "ar" },
+      { "review_id": "P004_R19", "text": "I wish it reclined fully flat.", "rating": 3, "verified_purchase": true, "raw_language": "en" },
+      { "review_id": "P004_R20", "text": "Good overall but has flaws.", "rating": 3, "verified_purchase": true, "raw_language": "en" }
+    ]
+  },
+  {
+    "product_id": "P005",
+    "product_name_en": "Breast Pump (Spectra S1)",
+    "product_name_ar": "مضخة حليب سبكترا اس 1",
+    "reviews": [
+      { "review_id": "P005_R01", "text": "Hospital grade performance, really helped establish my supply.", "rating": 5, "verified_purchase": true, "raw_language": "en" },
+      { "review_id": "P005_R02", "text": "أفضل شفاط جربته، صوته هادي وما يزعج البيبي وهو نايم", "rating": 5, "verified_purchase": true, "raw_language": "ar" },
+      { "review_id": "P005_R03", "text": "Having the built-in battery is a game changer for pumping at work.", "rating": 5, "verified_purchase": true, "raw_language": "en" },
+      { "review_id": "P005_R04", "text": "قوة الشفط ممتازة وتفريغ سريع", "rating": 5, "verified_purchase": true, "raw_language": "ar" },
+      { "review_id": "P005_R05", "text": "The parts are a bit bulky to wash compared to Medela.", "rating": 4, "verified_purchase": true, "raw_language": "en" },
+      { "review_id": "P005_R06", "text": "الحمدلله ارتحت معاه كثير، يستاهل كل درهم", "rating": 5, "verified_purchase": true, "raw_language": "ar" },
+      { "review_id": "P005_R07", "text": "Nightlight feature is incredibly useful.", "rating": 5, "verified_purchase": true, "raw_language": "en" },
+      { "review_id": "P005_R08", "text": "حجمه كبير شوي مو سهل التنقل فيه دايم", "rating": 4, "verified_purchase": true, "raw_language": "ar" },
+      { "review_id": "P005_R09", "text": "Much more comfortable than other pumps I've used.", "rating": 5, "verified_purchase": true, "raw_language": "en" },
+      { "review_id": "P005_R10", "text": "البطارية تطول ما شاء الله", "rating": 5, "verified_purchase": true, "raw_language": "ar" },
+      { "review_id": "P005_R11", "text": "Worth the investment.", "rating": 5, "verified_purchase": true, "raw_language": "en" },
+      { "review_id": "P005_R12", "text": "اوصي فيه لكل أم مرضعة", "rating": 5, "verified_purchase": true, "raw_language": "ar" },
+      { "review_id": "P005_R13", "text": "Wish it came with more flange sizes.", "rating": 4, "verified_purchase": true, "raw_language": "en" },
+      { "review_id": "P005_R14", "text": "ممتاز", "rating": 5, "verified_purchase": true, "raw_language": "ar" },
+      { "review_id": "P005_R15", "text": "Amazing product.", "rating": 5, "verified_purchase": true, "raw_language": "en" }
+    ]
+  },
+  {
+    "product_id": "P006",
+    "product_name_en": "Baby Cot (Bumble & Bird Classic)",
+    "product_name_ar": "سرير أطفال بامبل أند بيرد كلاسيك",
+    "reviews": [
+      { "review_id": "P006_R01", "text": "Beautiful wood finish, looks great in the nursery.", "rating": 5, "verified_purchase": true, "raw_language": "en" },
+      { "review_id": "P006_R02", "text": "سرير ممتاز وجودة الخشب قوية جدا", "rating": 5, "verified_purchase": true, "raw_language": "ar" },
+      { "review_id": "P006_R03", "text": "Took a while to assemble, instructions weren't perfectly clear.", "rating": 3, "verified_purchase": true, "raw_language": "en" },
+      { "review_id": "P006_R04", "text": "سعر مناسب مقارنة بالسوق", "rating": 4, "verified_purchase": true, "raw_language": "ar" },
+      { "review_id": "P006_R05", "text": "Sturdy cot, no wobbling.", "rating": 4, "verified_purchase": true, "raw_language": "en" },
+      { "review_id": "P006_R06", "text": "ألوانه راقية، حبيته للغرفة", "rating": 5, "verified_purchase": true, "raw_language": "ar" }
+    ]
+  },
+  {
+    "product_id": "P007",
+    "product_name_en": "Toy (VTech Musical Cube)",
+    "product_name_ar": "مكعب فيتيك الموسيقي",
+    "reviews": [
+      { "review_id": "P007_R01", "text": "Keeps my 9 month old entertained for ages. Lots of activities.", "rating": 5, "verified_purchase": true, "raw_language": "en" },
+      { "review_id": "P007_R02", "text": "Music can be a bit loud even on the lowest setting.", "rating": 4, "verified_purchase": true, "raw_language": "en" },
+      { "review_id": "P007_R03", "text": "Very durable, has been dropped many times and still works perfectly.", "rating": 5, "verified_purchase": true, "raw_language": "en" },
+      { "review_id": "P007_R04", "text": "Great for developing motor skills. The sorting blocks are nice.", "rating": 5, "verified_purchase": true, "raw_language": "en" },
+      { "review_id": "P007_R05", "text": "Only has English songs, wish it had Arabic too.", "rating": 3, "verified_purchase": true, "raw_language": "en" },
+      { "review_id": "P007_R06", "text": "Good quality toy.", "rating": 4, "verified_purchase": true, "raw_language": "en" },
+      { "review_id": "P007_R07", "text": "My baby loves the flashing lights.", "rating": 5, "verified_purchase": true, "raw_language": "en" },
+      { "review_id": "P007_R08", "text": "Batteries last a long time.", "rating": 5, "verified_purchase": true, "raw_language": "en" },
+      { "review_id": "P007_R09", "text": "A bit bulky to store away.", "rating": 4, "verified_purchase": true, "raw_language": "en" },
+      { "review_id": "P007_R10", "text": "Excellent gift for a 1 year old.", "rating": 5, "verified_purchase": true, "raw_language": "en" }
+    ]
+  },
+  {
+    "product_id": "P008",
+    "product_name_en": "Maternity Pillow",
+    "product_name_ar": "وسادة حمل",
+    "reviews": [
+      { "review_id": "P008_R01", "text": "Helped my back pain so much during the third trimester.", "rating": 5, "verified_purchase": true, "raw_language": "en" },
+      { "review_id": "P008_R02", "text": "وسادة مريحة جدا وخففت آلام الظهر عندي", "rating": 5, "verified_purchase": true, "raw_language": "ar" },
+      { "review_id": "P008_R03", "text": "The cover is rough and scratchy, I had to buy a different cover.", "rating": 2, "verified_purchase": true, "raw_language": "en" },
+      { "review_id": "P008_R04", "text": "Takes up half the bed, my husband hates it lol.", "rating": 3, "verified_purchase": true, "raw_language": "en" },
+      { "review_id": "P008_R05", "text": "This pillow is amazing, best purchase ever, highly recommend to all moms!!", "rating": 5, "verified_purchase": false, "raw_language": "en" },
+      { "review_id": "P008_R06", "text": "This pillow is incredible, best buy ever, strongly recommend to all moms!!", "rating": 5, "verified_purchase": false, "raw_language": "en" },
+      { "review_id": "P008_R07", "text": "This pillow is amazing, best purchase ever, highly recommended to all moms!", "rating": 5, "verified_purchase": false, "raw_language": "en" },
+      { "review_id": "P008_R08", "text": "This pillow is fantastic, best purchase ever, highly recommend to every mom!!", "rating": 5, "verified_purchase": false, "raw_language": "en" },
+      { "review_id": "P008_R09", "text": "This pillow is amazing, best item ever, highly recommend to all pregnant moms!!", "rating": 5, "verified_purchase": false, "raw_language": "en" },
+      { "review_id": "P008_R10", "text": "غطاء الوسادة يتغير لونه بعد الغسيل", "rating": 2, "verified_purchase": true, "raw_language": "ar" },
+      { "review_id": "P008_R11", "text": "Too soft, provides zero support for my bump.", "rating": 1, "verified_purchase": true, "raw_language": "en" },
+      { "review_id": "P008_R12", "text": "حجمها كبير وتاخذ مساحة بالسرير", "rating": 3, "verified_purchase": true, "raw_language": "ar" },
+      { "review_id": "P008_R13", "text": "Lost its shape after a month of use.", "rating": 2, "verified_purchase": true, "raw_language": "en" },
+      { "review_id": "P008_R14", "text": "حشوة الوسادة ضعيفة مو نفس الصورة ابد", "rating": 1, "verified_purchase": true, "raw_language": "ar" }
+    ]
+  },
+  {
+    "product_id": "P009",
+    "product_name_en": "Diaper Bag (Béaba)",
+    "product_name_ar": "شنطة حفاضات بيابا",
+    "reviews": [
+      { "review_id": "P009_R01", "text": "Stylish and has lots of compartments.", "rating": 4, "verified_purchase": true, "raw_language": "en" },
+      { "review_id": "P009_R02", "text": "شنطة عملية وشكلها انيق", "rating": 5, "verified_purchase": true, "raw_language": "ar" },
+      { "review_id": "P009_R03", "text": "Zipper broke after two weeks.", "rating": 2, "verified_purchase": true, "raw_language": "en" },
+      { "review_id": "P009_R04", "text": "غالية بس تستاهل، جيوبها كثيرة", "rating": 4, "verified_purchase": true, "raw_language": "ar" }
+    ]
+  },
+  {
+    "product_id": "P010",
+    "product_name_en": "Baby Food Blender",
+    "product_name_ar": "خلاط طعام أطفال",
+    "reviews": [
+      { "review_id": "P010_R01", "text": "Steams and blends in one step, very convenient.", "rating": 5, "verified_purchase": true, "raw_language": "en" },
+      { "review_id": "P010_R02", "text": "DANGEROUS! The blade came loose while blending and almost mixed into the food. Unacceptable.", "rating": 1, "verified_purchase": true, "raw_language": "en" },
+      { "review_id": "P010_R03", "text": "ممتاز وسريع في تحضير وجبات البيبي", "rating": 5, "verified_purchase": true, "raw_language": "ar" },
+      { "review_id": "P010_R04", "text": "Hard to clean the water tank, I worry about mold.", "rating": 3, "verified_purchase": true, "raw_language": "en" },
+      { "review_id": "P010_R05", "text": "الشفرة انفكت فجأة وقت الخلط، خفت على ولدي، هذا عيب خطير جدا", "rating": 1, "verified_purchase": true, "raw_language": "ar" },
+      { "review_id": "P010_R06", "text": "Saves me so much time in the kitchen.", "rating": 4, "verified_purchase": true, "raw_language": "en" },
+      { "review_id": "P010_R07", "text": "حجمه صغير وما ياخذ مساحة", "rating": 4, "verified_purchase": true, "raw_language": "ar" },
+      { "review_id": "P010_R08", "text": "Plastics stained orange after making carrots once.", "rating": 2, "verified_purchase": true, "raw_language": "en" },
+      { "review_id": "P010_R09", "text": "عملي جدا بس التنظيف متعب شوي", "rating": 4, "verified_purchase": true, "raw_language": "ar" },
+      { "review_id": "P010_R10", "text": "The capacity is quite small, only makes 2 portions.", "rating": 3, "verified_purchase": true, "raw_language": "en" },
+      { "review_id": "P010_R11", "text": "Good product but the safety issue with the blade needs addressing.", "rating": 2, "verified_purchase": true, "raw_language": "en" },
+      { "review_id": "P010_R12", "text": "شريته على المدح وما ندمت", "rating": 5, "verified_purchase": true, "raw_language": "ar" }
+    ]
+  }
+]
