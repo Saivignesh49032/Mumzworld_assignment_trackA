@@ -2,6 +2,10 @@
 
 A production-grade AI pipeline that synthesizes thousands of product reviews into a trusted, bilingual "Mom's Verdict." Built to reduce decision fatigue for mothers in the GCC.
 
+## 🎥 Walkthrough Video
+[**Watch the 3-minute demo here**]
+https://drive.google.com/file/d/10ojiCws5UM4d9gs3_eFqzcbiH698hWjw/view?usp=sharing
+
 ## 🚀 One-Paragraph Summary
 This project implements a robust 6-step AI pipeline to handle the "messy data" of e-commerce reviews. It uses local embeddings for bot detection, async orchestration for speed, and dual-LLM generation to ensure native-quality copy in both English and Arabic. Designed for the Mumzworld ecosystem, it prioritizes safety-first recommendations and strict schema validation to prevent hallucinations.
 
