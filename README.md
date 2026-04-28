@@ -39,7 +39,7 @@ This project implements a robust 6-step AI pipeline to handle the "messy data" o
 
 1.  **Clone & Venv**:
     ```bash
-    git clone <repo_url>
+    git clone https://github.com/Saivignesh49032/Mumzworld_assignment_trackA.git
     python -m venv .venv
     .\.venv\Scripts\Activate.ps1
     pip install -r requirements.txt
